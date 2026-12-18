@@ -17,7 +17,7 @@ knowing which of those a given layer actually needs.
 - An operations warehouse on D1 with a ten-minute cron ETL, multi-tenant from the first
   commit, over a source system that hard-deletes its own history on a rolling window.
 - AI in production on the Anthropic Claude API: server-side keys, hard daily spend caps, rate
-  limiting, KV caching and bot protection, and the judgement to take the model out where a
+  limiting, KV caching and bot protection, and the judgment to take the model out where a
   bundled dataset or a static file does the job better.
 
 **Also**
@@ -35,8 +35,8 @@ Before the engineering there was design, and there was selling, and all three ar
 Nearly two decades in design: CAD kitchens and fitted furniture, then the regional agency for the
 design system itself. A sales record running from high-net-worth property to enterprise B2B. And I
 have co-founded businesses, written the software that ran them, and sold them, most recently a pool
-service company I [started with a pickup and scaled on an ERP I wrote six months
-in](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/08_bali_pools_erp.md).
+service company I [started with a pickup and ran on an ERP system I designed and
+wrote](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/08_bali_pools_erp.md).
 
 Specifying work with a customer and pricing it while they watch is where all three meet. It is why
 I can run the discovery as well as the build, and why the line about small and medium businesses at
