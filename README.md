@@ -2,7 +2,8 @@
 
 I build operational software: the systems that run the work, not the ones that report on it
 afterwards. Based in Tennessee, working for small and medium businesses that have outgrown
-off-the-shelf.
+off-the-shelf. Since 2022 most of that work has been in cash logistics: armored car crews, cash
+depots, smart safes and ATMs.
 
 The stack follows the problem. I have shipped on edge compute, on Google Cloud, and on
 low-code where low-code genuinely fits, and the interesting engineering is nearly always in
@@ -10,22 +11,33 @@ knowing which of those a given layer actually needs.
 
 **Currently building**
 
-- Real-time reconciliation on Cloudflare Workers and Durable Objects. One object per session,
-  colocated SQLite, WebSocket Hibernation, offline-capable PWA. Sub-second shared state across
-  every device on the job, because interval sync makes a live shared tally impossible by
+- **[Cash eMotion™](https://tnc-usa.com/modules)**, my company's product for armored car operators,
+  live and in daily use in South Africa. It covers the crew's day on a phone, the bag count when a
+  truck comes back to base, ATM operations and the office's control room. It works with no signal,
+  reads in English or Spanish, and keeps each customer's data in its own region, Western Europe or
+  the United States.
+- Inside it, real-time reconciliation on Cloudflare Workers and Durable Objects. One object per
+  session, colocated SQLite, WebSocket Hibernation, offline-capable PWA. Sub-second shared state
+  across every device on the job, because interval sync makes a live shared tally impossible by
   design rather than by configuration.
 - An operations warehouse on D1 with a ten-minute cron ETL, multi-tenant from the first
   commit, over a source system that hard-deletes its own history on a rolling window.
-- AI in production on the Anthropic Claude API: server-side keys, hard daily spend caps, rate
-  limiting, KV caching and bot protection, and the judgment to take the model out where a
-  bundled dataset or a static file does the job better.
+- AI in production on photographs. A Google Gemini vision model copies out the slips crews
+  photograph, while the person is still there and can take a better picture, and ordinary code works
+  out what each figure means and checks it.
 
 **Also**
 
 Production route optimization on Google Cloud Fleet Routing with a custom constraint layer and
-crew allocator. A thirteen-app low-code estate across three countries on one shared relational
-model. Two-way API integration, OAuth2 service accounts, idempotent ETL, BigQuery. AI-native
-delivery through Claude Code and MCP-connected agents.
+crew allocator. Thirteen low-code apps for five businesses and my own company. Two-way API
+integration, OAuth2 service accounts, idempotent ETL, BigQuery. AI-native delivery through Claude
+Code and MCP-connected agents.
+
+[NewRoots USA](https://newroots.tnc-usa.com), seven tools for people settling in the US, which I
+designed and shipped on my own. Its one AI tool ran on the Anthropic Claude API behind server-side
+keys, hard daily spend caps, rate limiting, KV caching and bot protection, and is switched off for
+now. Twice the better answer was to take the model out, where a bundled dataset or a static file
+does the job better.
 
 A personal sports-betting assistant that never places a bet: prices from a licensed odds
 aggregator, fair-price and stake arithmetic, and a ledger graded from the scores, on a Worker
