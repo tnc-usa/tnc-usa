@@ -11,37 +11,54 @@ knowing which of those a given layer actually needs.
 
 **Currently building**
 
-- **[Cash eMotion™](https://tnc-usa.com/modules)**, my company's product for armored car operators,
-  live and in daily use in South Africa. It covers the crew's day on a phone, the bag count when a
-  truck comes back to base, ATM operations and the office's control room. It works with no signal,
-  reads in English or Spanish, and keeps each customer's data in its own region, Western Europe or
-  the United States.
-- Inside it, real-time reconciliation on Cloudflare Workers and Durable Objects. One object per
-  session, colocated SQLite, WebSocket Hibernation, offline-capable PWA. Sub-second shared state
-  across every device on the job, because interval sync makes a live shared tally impossible by
-  design rather than by configuration.
-- An operations warehouse on D1 with a ten-minute cron ETL, multi-tenant from the first
-  commit, over a source system that hard-deletes its own history on a rolling window.
-- AI in production on photographs. A Google Gemini vision model copies out the slips crews
-  photograph, while the person is still there and can take a better picture, and ordinary code works
-  out what each figure means and checks it.
+**[Cash eMotion™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md)**, my company's product for armored car operators: six web
+apps and a developer portal on one sign-in, live and in daily use in South Africa
+([tnc-usa.com/modules](https://tnc-usa.com/modules)). It works with no signal, reads in English or
+Spanish, and keeps each customer's data in its own region, Western Europe or the United States.
 
-**Also**
+- **[BoxRoom™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#boxroom)**, the live bag count when a truck comes back to
+  base. Cloudflare Workers and Durable Objects, one object per session, colocated SQLite, WebSocket
+  Hibernation, offline-capable PWA. Sub-second shared state across every device on the job, because
+  interval sync makes a live shared tally impossible by design rather than by configuration.
+- **[BagBoss™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#bagboss)**, the crew's working day on a phone: every load,
+  pickup and delivery scanned and signed for.
+- **[CashCentre](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#cashcentre)**, the control room: the day's sites, orders,
+  route sheets and ledger.
+- **[ATM Operations](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#atm-operations)**, a dashboard and a partner portal
+  over a warehouse on D1 with a ten-minute cron ETL, multi-tenant from the first commit, over a source
+  system that hard-deletes its own history on a rolling window.
+- **[MySafe™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#mysafe)**, for the retailer, whose staff announce each sealed
+  bag as it goes into the safe.
+- **[Cash handover](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#cash-handover)**, on a tablet at the cash center: each
+  seal scanned as it changes hands, and both sides sign.
+- **[Developer portal](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#developer-portal)**: a partner describes the data it
+  needs in plain English and gets an endpoint that serves that and nothing else.
 
-Production route optimization on Google Cloud Fleet Routing with a custom constraint layer and
-crew allocator. Thirteen low-code apps for five businesses and my own company. Two-way API
-integration, OAuth2 service accounts, idempotent ETL, BigQuery. AI-native delivery through Claude
-Code and MCP-connected agents.
+It has AI in production too: a Google Gemini vision model copies out the slips crews photograph, while
+the person is still there and can take a better picture, and ordinary code works out what each figure
+means and checks it.
 
-[NewRoots USA](https://newroots.tnc-usa.com), seven tools for people settling in the US, which I
-designed and shipped on my own. Its one AI tool ran on the Anthropic Claude API behind server-side
-keys, hard daily spend caps, rate limiting, KV caching and bot protection, and is switched off for
-now. Twice the better answer was to take the model out, where a bundled dataset or a static file
-does the job better.
+**Also built**
 
-A personal sports-betting assistant that never places a bet: prices from a licensed odds
-aggregator, fair-price and stake arithmetic, and a ledger graded from the scores, on a Worker
-with D1 and cron jobs. I ran it live for a week in September 2026 and then mothballed it.
+- **[NewRoots USA](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/newroots-usa.md)**, seven tools for people settling in the US, which I
+  designed and shipped on my own ([live](https://newroots.tnc-usa.com)). Its one AI tool ran on the
+  Anthropic Claude API behind server-side keys, hard daily spend caps, rate limiting, KV caching and
+  bot protection, and is switched off for now. Twice the better answer was to take the model out, where
+  a bundled dataset or a static file does the job better.
+- **[Route planning for cash-in-transit](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/01_route_optimization.md)**, production route
+  optimization on Google Cloud Fleet Routing with a custom constraint layer and crew allocator.
+- **[FLOW](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/08_bali_pools_erp.md)**, the ERP system and the technician's app that my own
+  pool company ran on.
+- **[Thirteen low-code apps](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/02_engineering_discipline_lowcode.md)** for five businesses and
+  my own company. I have since rebuilt three of them on Cloudflare: the crew's app, the control room
+  and the cash handover above.
+- **[A personal sports-betting assistant](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/betting-assistant.md)** that never places a bet:
+  prices from a licensed odds aggregator, fair-price and stake arithmetic, and a ledger graded from the
+  scores, on a Worker with D1 and cron jobs. I ran it live for a week in September 2026 and then
+  mothballed it.
+
+Across those: two-way API integration, OAuth2 service accounts, idempotent ETL and BigQuery, with
+AI-native delivery through Claude Code and MCP-connected agents.
 
 Before the engineering there was design, and there was selling, and all three are one career.
 Nearly two decades in design: CAD kitchens and fitted furniture, then the regional agency for the
@@ -57,7 +74,7 @@ the top is not a marketing claim.
 **Start here**
 
 [**solutions-engineering-portfolio**](https://github.com/tnc-usa/solutions-engineering-portfolio)
-is the hub: writeups, and sanitized code samples of the patterns above. Client engagements are
+is the hub: a page for each system, writeups, and sanitized code samples of the patterns above. Client engagements are
 generalized, and one is under an NDA.
 
 [tnc-usa.com](https://www.tnc-usa.com) ·
