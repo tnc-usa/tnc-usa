@@ -3,7 +3,7 @@
 I build operational software: the systems that run the work, not the ones that report on it
 afterwards. Based in Tennessee, working for small and medium businesses that have outgrown
 off-the-shelf. Since 2022 most of that work has been in cash logistics: armored car crews, cash
-depots, smart safes and ATMs.
+depots, smart safes and ATMs. My newest product is for companies that manage short-term rentals.
 
 The stack follows the problem. I have shipped on edge compute, on Google Cloud, and on
 low-code where low-code genuinely fits, and the interesting engineering is nearly always in
@@ -38,6 +38,14 @@ It has AI in production too: a Google Gemini vision model copies out the slips c
 the person is still there and can take a better picture, and ordinary code works out what each figure
 means and checks it.
 
+**[TennPM](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/tennpm.md)**, my company's product for companies that manage
+short-term rentals, live since December 2026 in English and Spanish ([tennpm.com](https://tennpm.com)).
+It runs a home between checkout and check-in, on a phone: the cleaning, the inspection, the supplies and
+the repairs. Inspecting, cleaning and reporting keep working with no signal. A home can't be marked
+guest-ready while a standard is unanswered, a correction has no photo of the result or an urgent problem
+is open, and the server works that out from the answers it has stored instead of taking the phone's word
+for it. A Cloudflare Worker with D1 and R2, in plain JavaScript.
+
 **Also built**
 
 - **[NewRoots USA](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/newroots-usa.md)**, seven tools for people settling in the US, which I
@@ -63,9 +71,10 @@ AI-native delivery through Claude Code and MCP-connected agents.
 Before the engineering there was design, and there was selling, and all three are one career.
 Nearly two decades in design: CAD kitchens and fitted furniture, then the regional agency for the
 design system itself. A sales record running from high-net-worth property to enterprise B2B. And I
-have co-founded businesses, written the software that ran them, and sold them, most recently a pool
-service company I [started with a pickup and ran on an ERP system I designed and
-wrote](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/08_bali_pools_erp.md).
+have co-founded and owned businesses and written the software that ran them. The most recent was a pool
+service company that I [started with a pickup and ran on an ERP system I designed and
+wrote](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/08_bali_pools_erp.md),
+and we sold it in 2024.
 
 Specifying work with a customer and pricing it while they watch is where all three meet. It is why
 I can run the discovery as well as the build, and why the line about small and medium businesses at
@@ -78,5 +87,6 @@ is the hub: a page for each system, writeups, and sanitized code samples of the 
 generalized, and one is under an NDA.
 
 [tnc-usa.com](https://www.tnc-usa.com) ·
+[TennPM](https://tennpm.com) ·
 [NewRoots USA](https://newroots.tnc-usa.com) ·
 sean@tnc-usa.com
