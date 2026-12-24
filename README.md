@@ -60,9 +60,9 @@ for it. A Cloudflare Worker with D1 and R2, in plain JavaScript.
 - **[Thirteen low-code apps](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/writeups/02_engineering_discipline_lowcode.md)** for five businesses and
   my own company. I have since rebuilt three of them on Cloudflare: the crew's app, the control room
   and the cash handover above.
-- **[Three smaller tools](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/small-tools.md)**: visit records for a
-  companion-care service for seniors, printing from a web app to a pocket printer over Bluetooth, and a
-  customer system that works offline on a phone.
+- **[Four smaller tools](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/small-tools.md)**: visit records for a
+  companion-care service for seniors, printing from a web app to a pocket printer over Bluetooth, a
+  customer system that works offline on a phone, and a script that files my mailbox.
 - **[A personal sports-betting assistant](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/betting-assistant.md)** that never places a bet:
   prices from a licensed odds aggregator, fair-price and stake arithmetic, and a ledger graded from the
   scores, on a Worker with D1 and cron jobs. I ran it live for a week in September 2026 and then
@@ -70,6 +70,12 @@ for it. A Cloudflare Worker with D1 and R2, in plain JavaScript.
 
 Across those: two-way API integration, OAuth2 service accounts, idempotent ETL and BigQuery, with
 AI-native delivery through Claude Code and MCP-connected agents.
+
+**[Concepts in exploration](https://github.com/tnc-usa/solutions-engineering-portfolio#concepts-in-exploration)**
+
+Five ideas I have researched and not built as products: a home-services marketplace with a binding price,
+a courier that runs a timetable, a darts scorer you talk to, an artificial window for rooms with no
+daylight, and a network of small indoor farms for restaurants.
 
 Before the engineering there was design, and there was selling, and all three are one career.
 Nearly two decades in design: CAD kitchens and fitted furniture, then the regional agency for the
