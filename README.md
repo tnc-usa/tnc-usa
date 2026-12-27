@@ -27,8 +27,8 @@ Spanish, and keeps each customer's data in its own region, Western Europe or the
 - **[ATM Operations](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#atm-operations)**, a dashboard and a partner portal
   over a warehouse on D1 with a ten-minute cron ETL, multi-tenant from the first commit, over a source
   system that hard-deletes its own history on a rolling window.
-- **[MySafe™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#mysafe)**, for the retailer, whose staff announce each sealed
-  bag as it goes into the safe.
+- **[MySafe™](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#mysafe)**, for the retailer with a manual safe, whose staff announce each sealed
+  bag as it goes into the safe. Linked to CIT MySafe graduates manual safes to Smarter Safes.
 - **[Cash handover](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#cash-handover)**, on a tablet at the cash center: each
   seal scanned as it changes hands, and both sides sign.
 - **[Developer portal](https://github.com/tnc-usa/solutions-engineering-portfolio/blob/main/systems/cash-emotion.md#developer-portal)**: a partner describes the data it
